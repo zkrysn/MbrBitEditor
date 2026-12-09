@@ -1,6 +1,6 @@
-# Derleme çıktıları
-bin/
+# Geçici derleme ve test çıktıları
 obj/
+bin/MbrTests*
 
 # Otomatik MBR yedekleri ve hata günlükleri
 backups/
